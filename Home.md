@@ -1,7 +1,12 @@
 # Welcome to the ispyb Python package wiki!
 
 ## ISPyB database schema overview
-Below is a simplified diagram of the main database tables and their relationships. Note that not all columns are shown, and the datatypes are omitted. The primary keys are always the first column(s) in each table. Next follow the foreign keys (ending in "Id"), and finally come all the regular columns. 
+Below is a simplified database diagram of the most relevant tables and their relationships. Note that: 
+* not all columns are shown
+* the datatypes are omitted
+* the primary keys are always the first column(s) in each table (usually named after the table and ending in "Id")
+* next follow the foreign keys (usually named after the table it referenes and ending in "Id")
+* all the regular columns are shown last 
 
 ![Diagram](https://github.com/DiamondLightSource/ispyb-api/blob/master/docs/ispyb-db.png)
 
